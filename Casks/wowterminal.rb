@@ -1,9 +1,9 @@
 cask "wowterminal" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.22.3"
-  sha256 arm:   "5e1901458058a2b6a8cb3ef1a2adda6a4b68836e9629dc0b49d82c23ecf06d7e",
-         intel: "4e4ee7078cb73f50fbce934b58c245325aab8ca91a4944b7c5c611cb8572a3f8"
+  version "0.22.4"
+  sha256 arm:   "7f98972e4930dd4f4e8c2dc2b2d8e0c8d86ddf1619cd553db8298be081ceb0d9",
+         intel: "62baf6b8d2d484141f0f91bf648c0ebb8bceca259af4e3282e8fef0e95c5404a"
 
   url "https://github.com/cuter74-dev/wowTerminal/releases/download/v#{version}/wowTerminal_#{version}_#{arch}.dmg"
   name "wowTerminal"
